@@ -1,5 +1,10 @@
 # Social Network Analysis with NetworkX
 
+<p align="center">
+  <img src="https://payamfirouzfar.github.io/assets/social-network-analytics.svg" alt="Social-Network-Analytics custom 3D project illustration" width="100%" />
+</p>
+
+
 This repository contains two notebooks I used to learn how graphs can represent and explain relationships in a network.
 
 ## What is covered
